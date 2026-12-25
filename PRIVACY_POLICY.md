@@ -1,36 +1,36 @@
 # Chính Sách Quyền Riêng Tư — VNReportSpam (Privacy Policy)
 
-*Cập nhật lần cuối / Last updated: 2026-12-20*
+*Cập nhật lần cuối / Last updated: 2026-12-26*
 
 ---
 
 ## Tiếng Việt
 
 ### 1. Giới thiệu & Tuyên bố độc lập
-**VNReportSpam** (`vn.antispam.reporter`) là ứng dụng tiện ích cộng đồng miễn phí giúp người dân Việt Nam nhanh chóng chọn số điện thoại gọi làm phiền (đặc biệt là đầu số máy bàn `02...`) và soạn/gửi tin nhắn phản ánh tới các tổng đài tiếp nhận chính thức (**156**, **5656**, **9198**).
+**VNReportSpam** là ứng dụng tiện ích cộng đồng miễn phí giúp người dân Việt Nam nhanh chóng chọn số điện thoại gọi làm phiền (đặc biệt là đầu số máy bàn `02...`) và soạn hoặc gửi tin nhắn phản ánh tới các tổng đài tiếp nhận chính thức (**5656** và **156**).
 
 **Tuyên bố miễn trừ:** VNReportSpam là dự án cộng đồng độc lập, **KHÔNG trực thuộc và KHÔNG đại diện cho bất kỳ cơ quan nhà nước hay nhà mạng viễn thông nào**.
 
 ### 2. Nguyên tắc "Không thu thập dữ liệu" (100% Ngoại tuyến)
-- Ứng dụng **KHÔNG yêu cầu quyền truy cập Internet (`android.permission.INTERNET`)**.
-- Mọi dữ liệu (nhật ký cuộc gọi hiển thị trong ứng dụng, danh sách số đã báo cáo, danh sách số đã loại bỏ) đều được xử lý và lưu trữ **cục bộ 100% ngay trên thiết bị của bạn**.
-- Chúng tôi **KHÔNG** thu thập, **KHÔNG** truyền tải lên máy chủ, **KHÔNG** bán và **KHÔNG** chia sẻ bất kỳ dữ liệu cá nhân nào cho bên thứ ba.
-- Ứng dụng tắt sao lưu đám mây (`android:allowBackup="false"`) để lịch sử báo cáo không tự động đồng bộ ra khỏi điện thoại.
-- Thông tin cú pháp phản ánh và đăng ký không quảng cáo được tham khảo từ cổng thông tin `https://nospam.vncert.vn/` của **Cục An ninh mạng (Bộ Công an)**. Người dùng nên cập nhật ứng dụng mới nhất để nhận thay đổi cú pháp (nếu có).
+- Ứng dụng **không kết nối mạng và không dùng Internet**.
+- Mọi dữ liệu (nhật ký cuộc gọi hiển thị trong ứng dụng, danh sách số đã báo cáo, danh sách số đã loại bỏ) đều được xử lý và lưu trữ **hoàn toàn ngay trên điện thoại của bạn**.
+- Chúng tôi **KHÔNG** thu thập, **KHÔNG** gửi lên máy chủ bên ngoài, **KHÔNG** bán và **KHÔNG** chia sẻ bất kỳ thông tin cá nhân nào cho bên thứ ba.
+- Ứng dụng tắt tính năng tự động sao lưu dữ liệu lên đám mây.
+- Thông tin cú pháp phản ánh và đăng ký không quảng cáo được tham khảo từ cổng thông tin `https://nospam.vncert.vn/` của **Cục An ninh mạng (Bộ Công an)**. Người dùng nên cập nhật phiên bản mới nhất để nhận thay đổi cú pháp (nếu có).
 
-### 3. Mục đích sử dụng các quyền Android
-VNReportSpam chỉ sử dụng các quyền sau trực tiếp trên thiết bị khi bạn đồng ý cấp phép:
-1. **`READ_CALL_LOG` (Đọc nhật ký cuộc gọi):** Hiển thị các cuộc gọi đến gần đây, tự lọc đầu số máy bàn `02...` và số lạ để người dùng (đặc biệt là người lớn tuổi) chọn số báo cáo nhanh mà không phải tự ghi chép, gõ lại từng chữ số.
-2. **`READ_CONTACTS` (Đọc danh bạ):** Chỉ dùng cục bộ trên máy để tự động loại trừ các số đã lưu trong danh bạ (người thân, bạn bè) khỏi danh sách cuộc gọi rác, tránh báo cáo nhầm.
-3. **`SEND_SMS` (Gửi tin nhắn SMS — tùy chọn):** Chỉ sử dụng khi người dùng chủ động bật chế độ *"Gửi tin nhắn tự động hàng loạt"* và tự bấm xác nhận gửi tin nhắn phản ánh tới tổng đài đã chọn (`156`, `5656`, `9198`). Chế độ mặc định của ứng dụng là mở sẵn ứng dụng Tin nhắn hệ thống (`smsto:`) để người dùng tự kiểm tra và bấm Gửi.
-4. **`READ_PHONE_STATE` (Trạng thái SIM — tùy chọn):** Chỉ dùng để hiển thị danh sách SIM 1 / SIM 2 trên máy 2 SIM khi người dùng chọn SIM gửi trong chế độ gửi tin nhắn tự động.
+### 3. Mục đích sử dụng các quyền trên điện thoại
+VNReportSpam chỉ sử dụng các quyền sau trực tiếp trên máy khi bạn đồng ý cấp phép:
+1. **Đọc nhật ký cuộc gọi:** Hiển thị các cuộc gọi đến gần đây, tự lọc đầu số máy bàn `02...` và số lạ để người dùng (đặc biệt là người lớn tuổi) chọn số báo cáo nhanh mà không phải tự ghi chép, gõ lại từng chữ số.
+2. **Đọc danh bạ:** Chỉ kiểm tra ngay trên máy để tự động loại trừ các số đã lưu trong danh bạ (người thân, bạn bè) khỏi danh sách báo cáo rác, tránh báo cáo nhầm.
+3. **Gửi tin nhắn SMS (tùy chọn):** Chỉ sử dụng khi bạn chủ động bật chế độ *"Gửi tin nhắn tự động hàng loạt"* và bấm xác nhận gửi tin nhắn phản ánh tới tổng đài miễn phí chính thức (**5656**). Chế độ mặc định của ứng dụng là mở sẵn ứng dụng Tin nhắn trên máy để bạn tự kiểm tra và bấm Gửi.
+4. **Nhận diện SIM 1 / SIM 2 (tùy chọn):** Chỉ dùng để phân biệt cuộc gọi vào SIM 1 hay SIM 2 trên máy 2 SIM nhằm lọc và gửi báo cáo đúng SIM đã nhận cuộc gọi.
 
 ### 4. Quyền kiểm soát của người dùng
 - Bạn có toàn quyền từ chối hoặc thu hồi bất kỳ quyền nào trong phần **Cài đặt > Ứng dụng > VNReportSpam** trên điện thoại.
-- Bạn có thể xóa toàn bộ lịch sử báo cáo ngay trong tab **Đã báo cáo** hoặc gỡ cài đặt ứng dụng để xóa sạch toàn bộ dữ liệu cục bộ.
+- Bạn có thể xóa toàn bộ lịch sử báo cáo ngay trong ứng dụng hoặc gỡ cài đặt ứng dụng để xóa sạch toàn bộ dữ liệu đã lưu trên máy.
 
 ### 5. Liên hệ
-Nếu có câu hỏi về chính sách quyền riêng tư, vui lòng mở issue tại trang hỗ trợ chính thức của dự án:  
+Nếu có câu hỏi về chính sách quyền riêng tư, vui lòng mở phản hồi tại trang thông tin chính thức của dự án:  
 https://github.com/VNAntiSpam/VNReportSpam
 
 ---
@@ -38,26 +38,25 @@ https://github.com/VNAntiSpam/VNReportSpam
 ## English
 
 ### 1. Overview & Non-Affiliation Disclaimer
-**VNReportSpam** (`vn.antispam.reporter`) is a free, independent community utility that helps citizens in Vietnam report suspected spam or scam phone calls (especially landline `02...` callers) via SMS/call to official Vietnamese reporting shortcodes (**156**, **5656**, **9198**).
+**VNReportSpam** is a free, independent offline community utility for Vietnam that helps people select unwanted or scam phone calls (especially `02...` landline numbers) and compose or send spam reports to official Vietnamese shortcodes (**5656** and **156**).
 
-**Disclaimer:** VNReportSpam is an independent open-source utility and is **NOT affiliated with, endorsed by, or representing any government agency or telecommunications carrier**.
+**Disclaimer:** VNReportSpam is an independent community utility and is **NOT affiliated with, endorsed by, or representing any government agency or telecommunications carrier**.
 
 ### 2. Zero Data Collection (100% Offline)
-- The app **does NOT request the `INTERNET` permission**.
-- All call log lookups, reported-number history, and dismissed-number lists are processed and stored **strictly on your device**.
+- The app **does not access the Internet** and works 100% offline.
+- All call log lookups, reported-number history, and dismissed-number lists are processed and stored **strictly on your device** with cloud backup disabled.
 - We do **NOT** collect, transmit, sell, or share any personal or device data with any server or third party.
-- Android cloud backup is disabled (`android:allowBackup="false"`).
 
-### 3. Permissions Usage
-All permissions are used strictly on-device only after explicit user consent:
-1. **`READ_CALL_LOG`**: Lists recent incoming/missed calls locally so users can identify unknown or `02...` landline numbers and report them without manual typing.
-2. **`READ_CONTACTS`**: Checks locally whether an incoming number is saved in contacts so known contacts are automatically excluded from the spam report list.
-3. **`SEND_SMS` (Optional)**: Used only when the user explicitly selects batch SMS mode and taps send to submit user-selected spam reports to official shortcodes (`156`, `5656`, `9198`). The default mode uses the standard `smsto:` intent without sending messages automatically.
-4. **`READ_PHONE_STATE` (Optional)**: Lists active SIM slots on dual-SIM devices so the user can choose which SIM sends batch reports.
+### 3. Why the App Requests Permissions
+All permissions are used strictly on your device only after your explicit consent:
+1. **Call Log Access:** Lists recent incoming and missed calls locally so users (especially seniors) can spot unknown or `02...` landline numbers and report them without typing numbers by hand.
+2. **Contacts Access:** Checks locally whether a number is saved in contacts so family, friends, and known contacts are automatically excluded from spam reporting.
+3. **Send SMS (Optional):** Used only when you choose automatic batch SMS mode and confirm sending reports to the official free shortcode (**5656**). The default mode opens your phone's Messages app pre-filled so you can review and send manually.
+4. **SIM / Phone State (Optional):** Identifies SIM 1 vs. SIM 2 on dual-SIM devices so reports are sent from the matching SIM.
 
 ### 4. Data Deletion & User Control
-Users can clear local report history at any time inside the app, revoke permissions in Android Settings, or uninstall the app to remove all locally stored records permanently.
+You can clear local report history at any time inside the app, revoke permissions in Android Settings, or uninstall the app to permanently remove all locally stored records.
 
 ### 5. Contact
-For privacy inquiries, please contact the developer via the official support repository:  
+For privacy inquiries, please reach out via the official support page:  
 https://github.com/VNAntiSpam/VNReportSpam
